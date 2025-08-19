@@ -1,0 +1,14 @@
+*.cmi
+*.cmo
+*.cmx 
+*.o
+*.d
+_d/
+computor-v2
+a.out
+node_module
+__pycache__
+.venv/
+.venv2/
+.cache
+obj/
